@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christ Embassy Mbarara | LoveWorld</title>
+<style>
+*{box-sizing:border-box;font-family:system-ui,Arial}
+body{margin:0;background:#050a18;color:#e6edff}
+.top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:12px 12px 0 12px;background:#050a18}
+.venue{color:#a8c5ff;font-size:14px;font-weight:700;line-height:1.4;max-width:45%;text-align:left}
+.top-nav{display:flex;flex-direction:row;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.top-nav a{text-decoration:none;font-weight:900;font-size:13px;padding:9px 12px;border-radius:50px;box-shadow:0 6px 16px rgba(0,0,0,.5);white-space:nowrap}
+.top-nav .nav-link{background:#0b1e4a;color:#4da3ff;border:1px solid #2563eb}
+.top-nav .kingschat{background:#FFD700;color:#070f28;box-shadow:0 0 15px rgba(255,215,0,.6)}
+.hero{background:#070f28;color:#fff;padding:20px 12px 20px;text-align:center;border-bottom:1px solid #1e3a8a;overflow:hidden}
+.welcome{font-size:26px;color:#a8c5ff;font-weight:700;margin:12px 0 10px 0;animation:bounceSmooth 2.5s ease-in-out infinite}
+@keyframes bounceSmooth{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero h1{font-size:clamp(28px, 7.2vw, 58px);white-space:nowrap;width:100%;margin:0 0 12px 0;color:#4da3ff;text-transform:uppercase;line-height:1.1;letter-spacing:0px;text-shadow:0 0 20px rgba(37,99,235,.6)}
+.giving-meaning{font-size:22px;color:#a8c5ff;font-weight:600;margin:0 0 14px 0}
+.hero p.join{font-size:20px;color:#a8c5ff;font-weight:600;margin:14px 0}
+.btn{display:inline-block;background:#2563eb;color:#fff;padding:14px 26px;border-radius:30px;font-weight:900;text-decoration:none;margin:6px;font-size:18px}
+.btn2{background:#0b1e4a;color:#4da3ff;border:1px solid #2563eb}
+section{padding:28px 18px;max-width:800px;margin:auto}
+h2{color:#4da3ff;font-size:30px}
+.card{background:#071530;padding:18px;border-radius:16px;margin:12px 0;border:1px solid #1e3a8a}
+.card h3{margin-top:0;color:#60a5fa;font-size:22px}
+.card p{color:#c7d8ff;font-size:18px}
+input,textarea,select{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:1.5px solid #1e3a8a;background:#050a18;color:#fff;outline:none;font-size:17px}
+button{width:100%;padding:15px;border:0;border-radius:12px;background:#2563eb;color:#fff;font-weight:900;font-size:18px}
+footer{background:#070f28;color:#4da3ff;text-align:center;padding:20px;border-top:1px solid #1e3a8a}
+footer p{font-size:17px}
+.vpm{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.vpm .box{border-radius:16px;padding:18px;color:#fff}
+.vpm .vision{background:#E85D1F}
+.vpm .purpose{background:#2A9AA8}
+.vpm .mission{background:#6B0F1A}
+.vpm h3{color:#fff;font-size:20px;margin:0 0 8px 0;text-transform:uppercase}
+.vpm p{color:#fff;font-size:16px;line-height:1.5;margin:0 0 10px 0}
+.vpm small{color:#FFE9A8;font-size:14px;line-height:1.8;display:block;font-weight:700}
+@media(max-width:600px){.vpm{grid-template-columns:1fr}}
+
+/* PARTNERSHIP ARMS - FIXED: NO WHITE, DARK THEME */
+.arms{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.arm{background:#071530;color:#e6edff;border:1px solid #1e3a8a;border-radius:16px;padding:16px;display:flex;gap:12px;align-items:flex-start}
+.arm h3{color:#60a5fa;font-size:19px;margin:0 0 6px 0}
+.arm p{color:#c7d8ff;font-size:16px;line-height:1.5;margin:0}
+/* LOGO - NO WHITE CIRCLE ANYMORE, DARK BACKGROUND, SQUARE */
+.arm-logo{flex-shrink:0;width:80px;height:80px;object-fit:contain;background:#071530;border-radius:12px;padding:0;border:1px solid #1e3a8a}
+@media(max-width:600px){.arms{grid-template-columns:1fr}}
+
+.map-box{padding:0 12px 28px;max-width:800px;margin:auto}
+.map-box iframe{width:100%;height:320px;border:2px solid #2563eb;border-radius:16px}
+.float{position:fixed;right:18px;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:900;box-shadow:0 8px 20px rgba(0,0,0,.5);color:#fff;font-size:17px;z-index:20}
+.whatsapp{bottom:78px;background:#25D366}
+.telegram{bottom:18px;background:#229ED9}
+img{max-width:100%;border-radius:12px}
+.big-banner{width:100%;max-width:800px;height:auto;object-fit:contain;margin-top:18px;border:2px solid #2563eb}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{height:auto;object-fit:contain;width:100%}
+.small-end{width:180px;height:auto;object-fit:contain}
+a{color:#4da3ff}
+</style>
+</head>
+<body>
+
+<div class="top-row">
+  <div class="venue">📍 Adit Mall Basement,<br>Opposite Bank of Uganda,<br>Mbarara</div>
+  <div class="top-nav">
+    <a class="nav-link" href="#about">About Us</a>
+    <a class="nav-link" href="#services">Services</a>
+    <a class="nav-link" href="#give">Give</a>
+    <a class="nav-link" href="#join">Join</a>
+    <a class="kingschat" href="https://kingschat.online" target="_blank">👑 KingsChat</a>
+  </div>
+</div>
+
+<div class="hero">
+<p class="welcome">Welcome</p>
+<h1>CHRIST EMBASSY MBARARA</h1>
+<p class="giving-meaning">.....Giving Your Life a Meaning</p>
+<p class="join">Join us this Sunday for a life-changing service!</p>
+<a class="btn" href="#services">Service Times</a>
+<a class="btn btn2" href="#watch">▶ Watch Live</a>
+<br>
+<img class="big-banner" src="pastorchris1.jpeg" alt="" onerror="this.style.display='none'">
+<p style="color:#60a5fa;font-weight:900">Global Service with Pastor Chris</p>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>Christ Embassy Mbarara is a LoveWorld church in Mbarara, Uganda. We teach the Word, worship, pray and help people grow in Christ.</p>
+
+<div class="vpm">
+  <div class="box vision">
+    <h3>Our Vision</h3>
+    <p>To take the divine presence of God to the nations and peoples of the World and to demonstrate the character of the Spirit.</p>
+    <small>From<br>✔ Colossians 1:27<br>✔ Ephesians 1:18<br>✔ Acts 20:32</small>
+  </div>
+  <div class="box purpose">
+    <h3>Our Purpose</h3>
+    <p>To raise generations of men and women who will come into their inheritance to fulfill God's dream.</p>
+    <small>From<br>✔ Colossians 1:27<br>✔ Ephesians 1:18<br>✔ Acts 20:32</small>
+  </div>
+  <div class="box mission">
+    <h3>Our Mission</h3>
+    <p>To make known and bring them into their inheritance.</p>
+    <small>From<br>✔ Colossians 1:27<br>✔ Ephesians 1:18<br>✔ Acts 20:32</small>
+  </div>
+</div>
+
+<h2>Pastor Chris Oyakhilome</h2>
+<p>Our Man of God - Rev. Dr. Chris Oyakhilome, President of LoveWorld.</p>
+<div class="gallery">
+  <img src="poster.jpg.png" alt="" onerror="this.style.display='none'">
+  <img src="pastorchris3.jpeg" alt="" onerror="this.style.display='none'">
+  <img src="pastorchris6.jpeg" alt="" onerror="this.style.display='none'">
+  <img src="pastorchris7.jpeg" alt="" onerror="this.style.display='none'">
+</div>
+</section>
+
+<section id="services">
+<h2>Service Times</h2>
+<div class="card">
+<h3>🙏 Sunday Service</h3>
+<p><b>First Service: 8:00 AM - 10:00 AM</b><br>
+<b>Second Service: 10:00 AM - 12:00 PM</b><br>
+Location: Adit Mall Basement, Opposite Bank of Uganda, Mbarara</p>
+</div>
+<div class="card">
+<h3>📖 Midweek Service</h3>
+<p><b>Wednesday: 5:30 PM</b></p>
+</div>
+</section>
+
+<section id="watch">
+<h2>Watch Live / Sermons</h2>
+<div class="card">
+<p>Join our live service on Google Meet.</p>
+<a class="btn" href="https://meet.google.com/PASTE-YOUR-MEET-LINK-HERE">Join on Google Meet</a>
+</div>
+</section>
+
+<section id="events">
+<h2>Upcoming Events</h2>
+<div class="card"><h3>Healing Streams</h3></div>
+<div class="card"><h3>Rhapsody of Realities Outreach</h3></div>
+<div class="card"><h3>Thanksgiving Service</h3></div>
+</section>
+
+<section id="give">
+<h2 style="text-align:center;color:#fff;background:#071530;padding:12px;border-radius:12px;border:1px solid #1e3a8a">SOME OF OUR PARTNERSHIP ARMS</h2>
+<div class="arms">
+
+  <div class="arm">
+    <img class="arm-logo" src="logos3.jpeg" alt="" onerror="this.style.display='none'">
+    <div><h3>Rhapsody of Realities</h3><p>The world's No.1 daily devotional, taking God's Word to every nation, in every language.</p></div>
+  </div>
+
+  <div class="arm">
+    <img class="arm-logo" src="logos4.jpeg" alt="" onerror="this.style.display='none'">
+    <div><h3>Healing Streams</h3><p>It is God's divine response to the cry of humanity for healing, restoration, and hope.</p></div>
+  </div>
+
+  <div class="arm">
+    <img class="arm-logo" src="logos2.jpeg" alt="" onerror="this.style.display='none'">
+    <div><h3>Ministry Programs</h3><p>Refers to all the special, spirit-led programs that we organize and carry out all around the world.</p></div>
+  </div>
+
+  <div class="arm">
+    <img class="arm-logo" src="logos1.jpeg" alt="" onerror="this.style.display='none'">
+    <div><h3>Inner City Missions</h3><p>Believing in the future of indigent children and taking action to reach and meet their needs, is the CORE of our work.</p></div>
+  </div>
+
+</div>
+
+<div class="card" style="margin-top:14px">
+<h3>How to Partner / Give</h3>
+<p>MTN MoMo: <b>0790710732</b><br>
+Airtel Money: <b>0745961665</b><br>
+Name: <b>Ainomugisha Isaac</b></p>
+<p>Choose an arm above and give to partner with us in taking the Gospel to the nations.</p>
+</div>
+</section>
+
+<section id="join">
+<h2>New Here? Join Us</h2>
+<form onsubmit="alert('Thank you! We will contact you.');return false;">
+<input placeholder="Your Full Name" required>
+<input placeholder="Phone / WhatsApp" required>
+<input placeholder="Where do you live in Mbarara?">
+<select><option>I want to join the church</option><option>I want prayer</option><option>I want to give my life to Christ</option><option>I want to visit</option></select>
+<textarea placeholder="Your message"></textarea>
+<button>Send</button>
+</form>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Location: Adit Mall Basement, Opposite Bank of Uganda, Mbarara</p>
+<p>📞 Phone: 0754 370674</p>
+<p>✈️ Telegram: 0754 370674</p>
+<p>👑 KingsChat: <a href="https://kingschat.online" target="_blank">Sign in to KingsChat</a></p>
+</section>
+
+<section style="text-align:center">
+<p style="color:#60a5fa">Our Worship Team</p>
+<img class="small-end" src="IMG_4276.JPG" alt="" onerror="this.parentElement.style.display='none'">
+</section>
+
+<div class="map-box">
+<h2 style="text-align:center">Find Us Here</h2>
+<iframe src="https://www.google.com/maps?q=Adit%20Mall%2C%20Mbarara%2C%20Uganda&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+<p style="text-align:center"><a href="https://www.google.com/maps/search/?api=1&query=Adit+Mall+Mbarara+Uganda" target="_blank">📍 Open in Google Maps - Adit Mall Basement, Opposite Bank of Uganda, Mbarara</a></p>
+</div>
+
+<footer>
+<p><b>CHRIST EMBASSY MBARARA</b><br>.....Giving Your Life a Meaning<br>© 2026 Christ Embassy Mbarara</p>
+</footer>
+
+<a class="float whatsapp" href="https://wa.me/256754370674?text=Hello%20Christ%20Embassy%20Mbarara%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20know%20more%20about%20the%20church%20and%20services.">💬 WhatsApp Us</a>
+<a class="float telegram" href="https://t.me/+256754370674?text=Hello%20Christ%20Embassy%20Mbarara%2C%20I%20visited%20your%20website%20and%20I%20would%20like%20to%20know%20more%20about%20the%20church%20and%20services.">✈️ Telegram Us</a>
+
+</body>
+</html>
